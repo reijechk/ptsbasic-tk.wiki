@@ -7,11 +7,11 @@ In the spirit of vintage computing the project's source files, and tools are pap
 
 ## References
 
-* PDP-11 handbook
+* PDP-11 handbook, http://www.bitsavers.org/pdf/dec/pdp11/handbooks/PDP11_Handbook1979.pdf
 
-* PTS BASIC,  
+* PTS BASIC, http://www.bitsavers.org/pdf/dec/pdp11/lang/basic/basic_pts/DEC-11-AJPB-D_PDP-11_BASIC_Programming_Manual_Dec70.pdf 
 
 * PiDP-11, https://obsolescence.wixsite.com/obsolescence/pidp-11
 
-* SimH
+* SimH, http://simh.trailing-edge.com/
 
